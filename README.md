@@ -6,8 +6,8 @@ An interactive Excel dashboard analysing IPL-style T20 data: 60 matches (22 Marc
 > This is a practice project on sample data, not an official IPL record.
 
 ## Dashboard Preview
-![Team dashboard](images/team_dashboard.png)
-![Player dashboard](images/player_dashboard.png)
+![Team dashboard](/Team%20dashboard.png)
+![Player dashboard](/Player%20dashboard.png)
 
 ## Business Problem
 A franchise's coaching and analytics staff need one place to compare team and player performance. Match, player, team and venue data sit in separate tables, which makes comparison slow and error-prone.
